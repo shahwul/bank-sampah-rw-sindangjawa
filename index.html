@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1F6A43">
+  <title>Buku Setoran Digital Sampah Anorganik RW — Desa Sindangjawa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke isi utama</a>
+
+  <div class="print-header" aria-hidden="true">
+    <h1 id="print-unit-title">PEMERINTAH DESA SINDANGJAWA — BANK SAMPAH ANORGANIK RW</h1>
+    <p id="print-unit-sub">Kec. Dukupuntang, Kab. Cirebon</p>
+    <p id="print-meta"></p>
+  </div>
+
+  <header class="app-header no-print">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+            <path d="M8 7h8"/>
+            <path d="M8 11h5"/>
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <h1 class="brand-title" id="header-title">Bank Sampah RW 02</h1>
+          <p class="brand-sub" id="header-sub">Desa Sindangjawa, Kec. Dukupuntang, Kab. Cirebon</p>
+        </div>
+      </div>
+
+      <div class="status-group">
+        <span id="sync-pill" class="status-pill" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="sync-pill-text">Tersimpan di perangkat</span>
+        </span>
+        <button type="button" id="btn-header-sync" class="btn btn-secondary btn-sm" hidden>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+            <path d="M3 3v5h5"/>
+            <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/>
+            <path d="M16 16h5v5"/>
+          </svg>
+          <span>Sinkron</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <nav class="app-nav no-print" aria-label="Menu utama">
+      <div class="nav-inner" role="tablist">
+        <p class="nav-section-label">Buku kas RW</p>
+        <button type="button" class="nav-btn" role="tab" id="tab-setor" aria-selected="true" aria-controls="panel-setor" data-tab="setor">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 5v14"/>
+              <path d="M5 12h14"/>
+            </svg>
+          </span>
+          <span>Setor/Tarik</span>
+        </button>
+        <button type="button" class="nav-btn" role="tab" id="tab-nasabah" aria-selected="false" aria-controls="panel-nasabah" data-tab="nasabah">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </span>
+          <span>Nasabah</span>
+        </button>
+        <button type="button" class="nav-btn" role="tab" id="tab-harga" aria-selected="false" aria-controls="panel-harga" data-tab="harga">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2Z"/>
+              <path d="M7 7h.01"/>
+            </svg>
+          </span>
+          <span>Harga</span>
+        </button>
+        <button type="button" class="nav-btn" role="tab" id="tab-rekap" aria-selected="false" aria-controls="panel-rekap" data-tab="rekap">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18"/>
+              <path d="M18 17V9"/>
+              <path d="M13 17V5"/>
+              <path d="M8 17v-3"/>
+            </svg>
+          </span>
+          <span>Rekap</span>
+        </button>
+      </div>
+    </nav>
+
+    <main id="main-content" class="app-main" tabindex="-1">
+      <!-- TAB 1: SETOR & TARIK -->
+      <section id="panel-setor" class="panel" role="tabpanel" aria-labelledby="tab-setor">
+        <div class="workbench-grid">
+          <div class="card no-print">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Catat Transaksi Warga</h2>
+                <p class="card-desc">Setoran sampah terpilah atau penarikan tabungan tunai</p>
+              </div>
+            </div>
+
+            <div class="segmented" role="group" aria-label="Jenis transaksi">
+              <button type="button" class="seg-btn" id="mode-setor" aria-pressed="true">Setor Sampah</button>
+              <button type="button" class="seg-btn" id="mode-tarik" aria-pressed="false">Tarik Saldo</button>
+            </div>
+
+            <div id="tx-error-summary" class="error-summary" role="alert" tabindex="-1" hidden>
+              <h3 class="error-summary-title">Periksa kembali isian berikut</h3>
+              <ul id="tx-error-list"></ul>
+            </div>
+
+            <!-- Form Setor Sampah -->
+            <form id="form-deposit" class="form-stack form-after-toggle" novalidate>
+              <div class="field-grid cols-2">
+                <div class="field">
+                  <label for="deposit-date">Tanggal setoran <span class="req">*</span></label>
+                  <input id="deposit-date" name="tanggal" type="date" class="input" required>
+                </div>
+                <div class="field">
+                  <label for="deposit-member">Pilih warga <span class="req">*</span></label>
+                  <div class="inline-row">
+                    <select id="deposit-member" name="memberId" class="select" required></select>
+                    <button type="button" class="btn btn-secondary" id="btn-quick-member">Warga baru</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field">
+                <div class="section-bar">
+                  <label>Rincian sampah anorganik <span class="req">*</span></label>
+                  <button type="button" class="btn btn-secondary btn-sm" id="btn-add-item">Tambah jenis</button>
+                </div>
+                <div id="deposit-items" class="items-list" aria-live="off"></div>
+              </div>
+
+              <div class="summary-bar ledger-slip" aria-live="polite">
+                <div class="ledger-slip-row">
+                  <span class="summary-label">Total berat timbangan</span>
+                  <span class="ledger-leader" aria-hidden="true"></span>
+                  <span class="summary-value num" id="deposit-total-kg">0 kg</span>
+                </div>
+                <div class="ledger-slip-row is-total">
+                  <span class="summary-label">Nilai masuk tabungan</span>
+                  <span class="ledger-leader" aria-hidden="true"></span>
+                  <span class="summary-value is-accent num" id="deposit-total-rp">Rp 0</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="deposit-note">Catatan (opsional)</label>
+                <input id="deposit-note" name="catatan" type="text" class="input" placeholder="Misal: botol sudah dipilah">
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="btn-submit-deposit">Simpan setoran</button>
+            </form>
+
+            <!-- Form Tarik Saldo -->
+            <form id="form-withdraw" class="form-stack form-after-toggle" novalidate hidden>
+              <div class="field-grid cols-2">
+                <div class="field">
+                  <label for="withdraw-date">Tanggal penarikan <span class="req">*</span></label>
+                  <input id="withdraw-date" name="tanggal" type="date" class="input" required>
+                </div>
+                <div class="field">
+                  <label for="withdraw-member">Pilih warga <span class="req">*</span></label>
+                  <select id="withdraw-member" name="memberId" class="select" required></select>
+                  <p class="helper is-balance num" id="withdraw-balance-info">Saldo tersedia: Rp 0</p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="withdraw-amount">Nominal penarikan (Rp) <span class="req">*</span></label>
+                <div class="inline-row">
+                  <input id="withdraw-amount" name="nominalRp" type="text" inputmode="numeric" class="input num" placeholder="10000" required>
+                  <button type="button" class="btn btn-secondary" id="btn-withdraw-all">Tarik semua</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="withdraw-note">Catatan (opsional)</label>
+                <input id="withdraw-note" name="catatan" type="text" class="input" placeholder="Misal: ambil tabungan tunai">
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="btn-submit-withdraw">Simpan penarikan</button>
+            </form>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Riwayat Transaksi Terbaru</h2>
+                <p class="card-desc">10 pencatatan terakhir di buku kas RW</p>
+              </div>
+            </div>
+            <div id="recent-tx-container"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: NASABAH & BUKU TABUNGAN -->
+      <section id="panel-nasabah" class="panel" role="tabpanel" aria-labelledby="tab-nasabah" hidden>
+        <div class="kpi-grid kpi-grid-2">
+          <div class="kpi-card">
+            <p class="kpi-label">Nasabah terdaftar</p>
+            <p class="kpi-value num" id="kpi-member-count">0</p>
+          </div>
+          <div class="kpi-card kpi-card-featured">
+            <p class="kpi-label">Total saldo tabungan warga</p>
+            <p class="kpi-value is-green num" id="kpi-member-total-saldo">Rp 0</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Daftar Nasabah &amp; Buku Tabungan</h2>
+              <p class="card-desc">Pilih warga untuk membuka lembar buku tabungan</p>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm no-print" id="btn-add-member">Tambah nasabah</button>
+          </div>
+
+          <div class="field-grid cols-2 filter-bar no-print">
+            <div class="field">
+              <label for="member-search">Cari warga</label>
+              <input id="member-search" type="search" class="input" placeholder="Cari nama atau no. HP">
+            </div>
+            <div class="field">
+              <label for="member-rt-filter">Filter RT</label>
+              <select id="member-rt-filter" class="select">
+                <option value="ALL">Semua RT</option>
+                <option value="RT 01">RT 01</option>
+                <option value="RT 02">RT 02</option>
+                <option value="RT 03">RT 03</option>
+                <option value="RT 04">RT 04</option>
+                <option value="RT 05">RT 05</option>
+                <option value="RT 06">RT 06</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="member-list-container" class="list-stack"></div>
+        </div>
+      </section>
+
+      <!-- TAB 3: DAFTAR HARGA SAMPAH -->
+      <section id="panel-harga" class="panel" role="tabpanel" aria-labelledby="tab-harga" hidden>
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Daftar Harga Sampah</h2>
+              <p class="card-desc">Harga beli per kilogram mengikuti patokan pengepul</p>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm no-print" id="btn-add-waste">Tambah jenis</button>
+          </div>
+
+          <p class="notice notice-gap">
+            Harga baru berlaku untuk setoran berikutnya. Catatan setoran sebelumnya tetap memakai harga saat ditimbang.
+          </p>
+
+          <div id="catalog-list-container" class="list-stack"></div>
+        </div>
+      </section>
+
+      <!-- TAB 4: REKAP BULANAN & EKSPOR -->
+      <section id="panel-rekap" class="panel" role="tabpanel" aria-labelledby="tab-rekap" hidden>
+        <div class="card no-print">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Rekap Bulanan &amp; Ekspor</h2>
+              <p class="card-desc">Ringkasan timbangan, arus kas tabungan, dan arsip laporan</p>
+            </div>
+          </div>
+
+          <div class="field-grid cols-2">
+            <div class="field">
+              <label for="recap-month">Periode bulan</label>
+              <div class="inline-row">
+                <input id="recap-month" type="month" class="input">
+                <button type="button" class="btn btn-secondary" id="btn-recap-all">Semua bulan</button>
+              </div>
+            </div>
+            <div class="field field-end">
+              <span class="sr-only">Aksi ekspor dan cetak</span>
+              <div class="btn-group">
+                <button type="button" class="btn btn-primary btn-sm" id="btn-export-tx">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                  </svg>
+                  <span>CSV transaksi</span>
+                </button>
+                <button type="button" class="btn btn-secondary btn-sm" id="btn-export-members">CSV saldo</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="btn-print-recap">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 6 2 18 2 18 9"/>
+                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                    <rect x="6" y="14" width="12" height="8"/>
+                  </svg>
+                  <span>Cetak</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi-grid kpi-grid-recap">
+          <div class="kpi-card kpi-card-featured">
+            <p class="kpi-label">Total saldo kas RW</p>
+            <p class="kpi-value is-green num" id="recap-kpi-kas">Rp 0</p>
+          </div>
+          <div class="kpi-card">
+            <p class="kpi-label">Sampah terkumpul</p>
+            <p class="kpi-value num" id="recap-kpi-kg">0 kg</p>
+          </div>
+          <div class="kpi-card">
+            <p class="kpi-label">Setoran masuk</p>
+            <p class="kpi-value num" id="recap-kpi-setor">Rp 0</p>
+          </div>
+          <div class="kpi-card">
+            <p class="kpi-label">Penarikan saldo</p>
+            <p class="kpi-value num" id="recap-kpi-tarik">Rp 0</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Komposisi Jenis Sampah</h2>
+              <p class="card-desc" id="recap-period-label">Memuat periode</p>
+            </div>
+          </div>
+          <div id="recap-waste-container"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Daftar Transaksi Periode Ini</h2>
+            </div>
+          </div>
+          <div id="recap-tx-container"></div>
+        </div>
+
+        <div class="card no-print">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Database Google Sheets &amp; Cadangan</h2>
+              <p class="card-desc">Simpan salinan otomatis ke Google Drive resmi pengurus RW</p>
+            </div>
+          </div>
+
+          <form id="form-settings" class="form-stack" novalidate>
+            <div class="field">
+              <label for="settings-url">URL Web App Google Apps Script</label>
+              <input id="settings-url" type="url" class="input" placeholder="https://script.google.com/macros/s/.../exec">
+              <p class="helper">Kosongkan untuk tetap memakai data di perangkat ini. Panduan lengkap tersedia di file <code>PANDUAN-SETUP.md</code>.</p>
+            </div>
+            <div class="field">
+              <label for="settings-token">Token keamanan (opsional)</label>
+              <input id="settings-token" type="text" class="input" placeholder="Samakan dengan SECRET_TOKEN di Code.gs">
+            </div>
+            <div class="btn-group">
+              <button type="submit" class="btn btn-primary btn-sm">Simpan pengaturan</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="btn-sync-now">Sinkronkan sekarang</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="btn-push-all">Unggah semua data lokal</button>
+            </div>
+          </form>
+
+          <hr class="divider">
+
+          <div class="btn-group">
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-backup-json">Ekspor cadangan JSON</button>
+            <button type="button" class="btn btn-danger-outline btn-sm" id="btn-reset-seed">Muat ulang data contoh</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="print-footer" aria-hidden="true">
+    <div>
+      <p>Mengetahui,</p>
+      <p>Ketua RW</p>
+      <div class="print-sign-space"></div>
+      <p>( ________________________ )</p>
+    </div>
+    <div>
+      <p id="print-date-place">Sindangjawa, .......................</p>
+      <p>Pengurus Bank Sampah RW</p>
+      <div class="print-sign-space"></div>
+      <p>( ________________________ )</p>
+    </div>
+  </div>
+
+  <!-- MODAL: TAMBAH / EDIT NASABAH -->
+  <dialog id="dialog-member" class="modal" aria-labelledby="dialog-member-title">
+    <form id="form-member" method="dialog" novalidate>
+      <div class="modal-header">
+        <h2 id="dialog-member-title" class="card-title">Tambah Nasabah Baru</h2>
+        <button type="button" class="btn btn-secondary btn-sm" data-close-dialog="dialog-member" aria-label="Tutup jendela">Tutup</button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="member-edit-id">
+        <div class="field">
+          <label for="member-name">Nama lengkap warga <span class="req">*</span></label>
+          <input id="member-name" type="text" class="input" required placeholder="Misal: Ibu Dewi Lestari">
+          <p id="member-name-error" class="field-error" hidden></p>
+        </div>
+        <div class="field-grid cols-2">
+          <div class="field">
+            <label for="member-rt">RT <span class="req">*</span></label>
+            <select id="member-rt" class="select" required>
+              <option value="RT 01">RT 01</option>
+              <option value="RT 02">RT 02</option>
+              <option value="RT 03">RT 03</option>
+              <option value="RT 04">RT 04</option>
+              <option value="RT 05">RT 05</option>
+              <option value="RT 06">RT 06</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="member-hp">Nomor HP / WA (opsional)</label>
+            <input id="member-hp" type="tel" inputmode="tel" class="input" placeholder="0812xxxxxxxx">
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-close-dialog="dialog-member">Batal</button>
+        <button type="submit" class="btn btn-primary">Simpan nasabah</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- MODAL: BUKU TABUNGAN WARGA -->
+  <dialog id="dialog-buku" class="modal" aria-labelledby="dialog-buku-title">
+    <div class="modal-header no-print">
+      <h2 id="dialog-buku-title" class="card-title">Buku Tabungan Warga</h2>
+      <button type="button" class="btn btn-secondary btn-sm" data-close-dialog="dialog-buku" aria-label="Tutup buku tabungan">Tutup</button>
+    </div>
+    <div class="modal-body" id="buku-content"></div>
+    <div class="modal-footer no-print">
+      <button type="button" class="btn btn-secondary btn-sm" id="btn-buku-edit">Edit data warga</button>
+      <button type="button" class="btn btn-secondary btn-sm" id="btn-buku-print">Cetak buku</button>
+      <button type="button" class="btn btn-secondary btn-sm" id="btn-buku-tarik">Tarik saldo</button>
+      <button type="button" class="btn btn-primary btn-sm" id="btn-buku-setor">Setor untuk warga ini</button>
+    </div>
+  </dialog>
+
+  <!-- MODAL: TAMBAH / EDIT JENIS SAMPAH -->
+  <dialog id="dialog-waste" class="modal" aria-labelledby="dialog-waste-title">
+    <form id="form-waste" method="dialog" novalidate>
+      <div class="modal-header">
+        <h2 id="dialog-waste-title" class="card-title">Tambah Jenis Sampah</h2>
+        <button type="button" class="btn btn-secondary btn-sm" data-close-dialog="dialog-waste" aria-label="Tutup jendela">Tutup</button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="waste-edit-id">
+        <div class="field">
+          <label for="waste-name">Nama jenis sampah <span class="req">*</span></label>
+          <input id="waste-name" type="text" class="input" required placeholder="Misal: Botol plastik (PET)">
+          <p id="waste-name-error" class="field-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="waste-price">Harga per kg (Rp) <span class="req">*</span></label>
+          <input id="waste-price" type="text" inputmode="numeric" class="input num" required placeholder="3500">
+          <p id="waste-price-error" class="field-error" hidden></p>
+        </div>
+        <div class="field">
+          <label class="checkbox-row">
+            <input id="waste-active" type="checkbox" checked class="checkbox-input">
+            <span>Aktif (tampil di formulir setoran)</span>
+          </label>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-close-dialog="dialog-waste">Batal</button>
+        <button type="submit" class="btn btn-primary">Simpan harga</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- MODAL: KONFIRMASI HAPUS / RESET -->
+  <dialog id="dialog-confirm" class="modal" aria-labelledby="dialog-confirm-title">
+    <div class="modal-header">
+      <h2 id="dialog-confirm-title" class="card-title">Konfirmasi</h2>
+    </div>
+    <div class="modal-body">
+      <p id="dialog-confirm-message"></p>
+    </div>
+    <div class="modal-footer">
+      <button type="button" class="btn btn-secondary" data-close-dialog="dialog-confirm">Batal</button>
+      <button type="button" class="btn btn-danger" id="btn-confirm-yes">Ya, lanjutkan</button>
+    </div>
+  </dialog>
+
+  <div class="toast-container no-print" aria-live="polite" aria-atomic="true">
+    <div id="toast" class="toast" hidden></div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
